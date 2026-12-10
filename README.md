@@ -1,6 +1,5 @@
 <div align="center">
 
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4B1535,100:F3C8DC&height=170&section=header&text=Isabelle&fontSize=54&fontColor=FAF2F6&fontAlignY=38&desc=Full-Stack%20%E2%80%A2%20Ci%C3%AAncia%20de%20Dados%20%26%20IA&descSize=18&descAlignY=62&descColor=F3C8DC" width="100%" alt="Banner Isabelle" />
 
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/isardrgs/isardrgs/main/assets/logo-rosa.svg" />
