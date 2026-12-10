@@ -28,9 +28,6 @@
       <img src="https://img.shields.io/badge/E--mail-C8E64A?style=for-the-badge&logo=gmail&logoColor=230D1A" alt="E-mail" />
     </a>
   </p>
- <img src="https://raw.githubusercontent.com/isardrgs/isardrgs/main/assets/banner-pokemon.jpg" width="50%" alt="Banner Pokémon" />
-
-  <br /><br />
 
 </div>
 
@@ -43,7 +40,11 @@ Sou estudante de **Ciência da Computação** (formatura prevista para o **2º s
 - **Engenharia de Software & Full-Stack:** desenvolvimento de aplicações web responsivas e softwares desktop com arquitetura organizada e integração com LLMs.
 - **Dados, IA & Visão Computacional:** análise de dados, telemetria, modelos de Machine Learning e visão computacional com Python.
 - **Portfólio & Identidade Visual:** conheça meus projetos com previews interativos em [isardrgs.github.io/portfolio-tecnologia](https://isardrgs.github.io/portfolio-tecnologia/).
+- 
+  <br /><br />
+ <img src="https://raw.githubusercontent.com/isardrgs/isardrgs/main/assets/banner-pokemon.jpg" width="50%" alt="Banner Pokémon" />
 
+  <br /><br />
 ---
 
 ### Stack Tecnológico
