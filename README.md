@@ -1,5 +1,8 @@
 <div align="center">
 
+  <img src="https://raw.githubusercontent.com/isardrgs/isardrgs/main/assets/banner-pokemon.jpg" width="100%" alt="Banner Pokémon" />
+
+  <br /><br />
 
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/isardrgs/isardrgs/main/assets/logo-rosa.svg" />
