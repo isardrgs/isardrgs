@@ -52,11 +52,29 @@ Sou estudante de **Ciência da Computação** (formatura prevista para o **2º s
 
 <div align="center">
 
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=python,js,ts,java,c,mysql,html,css,tailwind,react,nextjs,fastapi,electron,opencv,git,github&perline=8" alt="Stack Tecnológico" />
-  </a>
+  <p>
+    <img src="https://skillicons.dev/icons?i=python" width="48" height="48" alt="Python" title="Python" />
+    <img src="https://skillicons.dev/icons?i=js" width="48" height="48" alt="JavaScript" title="JavaScript" />
+    <img src="https://skillicons.dev/icons?i=ts" width="48" height="48" alt="TypeScript" title="TypeScript" />
+    <img src="https://skillicons.dev/icons?i=java" width="48" height="48" alt="Java" title="Java" />
+    <img src="https://skillicons.dev/icons?i=c" width="48" height="48" alt="C" title="C" />
+    <img src="https://skillicons.dev/icons?i=mysql" width="48" height="48" alt="MySQL" title="MySQL" />
+    <img src="https://skillicons.dev/icons?i=html" width="48" height="48" alt="HTML" title="HTML" />
+    <img src="https://skillicons.dev/icons?i=css" width="48" height="48" alt="CSS" title="CSS" />
+  </p>
 
-  <br /><br />
+  <p>
+    <img src="https://skillicons.dev/icons?i=tailwind" width="48" height="48" alt="Tailwind CSS" title="Tailwind CSS" />
+    <img src="https://skillicons.dev/icons?i=react" width="48" height="48" alt="React" title="React" />
+    <img src="https://skillicons.dev/icons?i=nextjs" width="48" height="48" alt="Next.js" title="Next.js" />
+    <img src="https://skillicons.dev/icons?i=fastapi" width="48" height="48" alt="FastAPI" title="FastAPI" />
+    <img src="https://skillicons.dev/icons?i=electron" width="48" height="48" alt="Electron" title="Electron" />
+    <img src="https://skillicons.dev/icons?i=opencv" width="48" height="48" alt="OpenCV" title="OpenCV" />
+    <img src="https://skillicons.dev/icons?i=git" width="48" height="48" alt="Git" title="Git" />
+    <img src="https://skillicons.dev/icons?i=github" width="48" height="48" alt="GitHub" title="GitHub" />
+  </p>
+
+  <br />
 
   <p>
     <img src="https://img.shields.io/badge/Pandas-4B1535?style=flat-square&logo=pandas&logoColor=F3C8DC" alt="Pandas" />
