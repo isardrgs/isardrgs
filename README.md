@@ -1,9 +1,5 @@
 <div align="center">
 
-  <img src="https://raw.githubusercontent.com/isardrgs/isardrgs/main/assets/banner-pokemon.jpg" width="50%" alt="Banner Pokémon" />
-
-  <br /><br />
-
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/isardrgs/isardrgs/main/assets/logo-rosa.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/isardrgs/isardrgs/main/assets/logo-vinho.svg" />
@@ -32,6 +28,9 @@
       <img src="https://img.shields.io/badge/E--mail-C8E64A?style=for-the-badge&logo=gmail&logoColor=230D1A" alt="E-mail" />
     </a>
   </p>
+ <img src="https://raw.githubusercontent.com/isardrgs/isardrgs/main/assets/banner-pokemon.jpg" width="50%" alt="Banner Pokémon" />
+
+  <br /><br />
 
 </div>
 
