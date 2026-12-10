@@ -43,7 +43,7 @@ Sou estudante de **Ciência da Computação** (formatura prevista para o **2º s
 - 
 <div align="center"> 
   
- <img src="https://raw.githubusercontent.com/isardrgs/isardrgs/main/assets/banner-pokemon.jpg" width="50%"  align="center" alt="Banner Pokémon" />
+ <img src="https://raw.githubusercontent.com/isardrgs/isardrgs/main/assets/banner-pokemon.gif" width="50%" alt="Banner Pokémon" />
 
 </div>
 ---
