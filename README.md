@@ -42,7 +42,7 @@ Sou estudante de **Ciência da Computação** (formatura prevista para o **2º s
 - **Portfólio & Identidade Visual:** conheça meus projetos com previews interativos em [isardrgs.github.io/portfolio-tecnologia](https://isardrgs.github.io/portfolio-tecnologia/).
 - 
   <br /><br />
- <img src="https://raw.githubusercontent.com/isardrgs/isardrgs/main/assets/banner-pokemon.jpg" width="50%" alt="Banner Pokémon" />
+ <img src="https://raw.githubusercontent.com/isardrgs/isardrgs/main/assets/banner-pokemon.jpg" width="50%"  align="center" alt="Banner Pokémon" />
 
   <br /><br />
 ---
