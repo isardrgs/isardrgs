@@ -65,13 +65,3 @@ Sou estudante de **Ciência da Computação** (formatura prevista para o **2º s
 
 ---
 
-### Estatísticas no GitHub
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com/?user=isardrgs&background=120910&border=3B1E30&stroke=3B1E30&ring=F3C8DC&fire=C8E64A&currStreakNum=FAF2F6&sideNums=FAF2F6&currStreakLabel=F3C8DC&sideLabels=FAF2F6&dates=C7A9B9&border_radius=16" alt="GitHub Streak" />
-</div>
-
-<div align="center">
-  <br />
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:F3C8DC,100:4B1535&height=90&section=footer" width="100%" alt="Footer Wave" />
-</div>
