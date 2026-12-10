@@ -41,10 +41,11 @@ Sou estudante de **Ciência da Computação** (formatura prevista para o **2º s
 - **Dados, IA & Visão Computacional:** análise de dados, telemetria, modelos de Machine Learning e visão computacional com Python.
 - **Portfólio & Identidade Visual:** conheça meus projetos com previews interativos em [isardrgs.github.io/portfolio-tecnologia](https://isardrgs.github.io/portfolio-tecnologia/).
 - 
-  <br /><br />
+<div align="center"> 
+  
  <img src="https://raw.githubusercontent.com/isardrgs/isardrgs/main/assets/banner-pokemon.jpg" width="50%"  align="center" alt="Banner Pokémon" />
 
-  <br /><br />
+</div>
 ---
 
 ### Stack Tecnológico
